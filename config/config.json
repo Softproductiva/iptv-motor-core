@@ -1,0 +1,1959 @@
+{
+    "make_stream": [
+        {
+            "id": "GUIA",
+            "name": "86 GUÍA DE CANALES",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Música",
+            "input": [
+                "rtp://enp1s0f1@238.2.3.101:8301"
+            ],
+            "output": [
+                "udp://enp1s0f1@237.2.2.199:1099",
+                "http://192.168.1.5:11099"
+            ],
+            "enable": true,
+            "service_name": "GUIA DE CANALES"
+        },
+        {
+            "id": "CINE_MEXICANO",
+            "name": "75 CINE MEXICANO",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "input": [
+                "udp://lo@239.2.2.112:9012#pnr=85"
+            ],
+            "enable": true,
+            "output": [
+                "udp://enp1s0f1@237.2.2.175:1075",
+                "http://192.168.1.5:11075"
+            ],
+            "groups": {
+                "Tipo de contenido": "Cine"
+            },
+            "service_name": "CINE MEXICANO"
+        },
+        {
+            "id": "PANICO",
+            "name": "77 PANICO",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "input": [
+                "udp://lo@239.2.2.112:9012#pnr=87"
+            ],
+            "enable": true,
+            "output": [
+                "udp://enp1s0f1@237.2.2.177:1077",
+                "http://192.168.1.5:11077"
+            ],
+            "groups": {
+                "Tipo de contenido": "Cine"
+            },
+            "service_name": "PANICO"
+        },
+        {
+            "id": "CINEMA_PLATINO",
+            "name": "78 CINEMA PLATINO",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "input": [
+                "udp://lo@239.2.2.112:9012#pnr=86"
+            ],
+            "enable": true,
+            "output": [
+                "udp://enp1s0f1@237.2.2.178:1078",
+                "http://192.168.1.5:11078"
+            ],
+            "groups": {
+                "Tipo de contenido": "Cine"
+            },
+            "service_name": "CINEMA PLATINO"
+        },
+        {
+            "id": "DISTRITO_COMEDIA",
+            "name": "58 DISTRITO COMEDIA",
+            "input": [
+                "udp://lo@239.2.2.113:9013#pnr=104"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Variedades",
+            "output": [
+                "udp://enp1s0f1@237.2.2.158:1058",
+                "http://192.168.1.5:11058"
+            ],
+            "service_name": "DISTRITO COMEDIA",
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "enable": true
+        },
+        {
+            "id": "TELEHITS",
+            "name": "83 TELEHITS",
+            "input": [
+                "udp://lo@239.2.2.113:9013#pnr=108"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Música",
+            "output": [
+                "udp://enp1s0f1@237.2.2.183:1083",
+                "http://192.168.1.5:11083"
+            ],
+            "service_name": "TELEHITS",
+            "groups": {
+                "Tipo de contenido": "Música"
+            },
+            "enable": true
+        },
+        {
+            "id": "TELEHIT_MUSIC",
+            "name": "84 TELEHIT MUSIC",
+            "input": [
+                "udp://lo@239.2.2.113:9013#pnr=109"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Música",
+            "output": [
+                "udp://enp1s0f1@237.2.2.184:1084",
+                "http://192.168.1.5:11084"
+            ],
+            "service_name": "TELEHIT MUSIC",
+            "groups": {
+                "Tipo de contenido": "Música"
+            },
+            "enable": true
+        },
+        {
+            "id": "UNIVISION",
+            "name": "52 UNIVISION",
+            "input": [
+                "udp://lo@239.2.2.113:9013#pnr=111"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Novelas",
+            "output": [
+                "udp://enp1s0f1@237.2.2.152:1052",
+                "http://192.168.1.5:11052"
+            ],
+            "service_name": "UNIVISION",
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "enable": true
+        },
+        {
+            "id": "DE_PELICULA",
+            "name": "76 DE PELICULA",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "input": [
+                "udp://lo@239.2.2.113:9013#pnr=113"
+            ],
+            "enable": true,
+            "output": [
+                "udp://enp1s0f1@237.2.2.176:1076",
+                "http://192.168.1.5:11076"
+            ],
+            "groups": {
+                "Tipo de contenido": "Cine"
+            },
+            "service_name": "DE PELICULA"
+        },
+        {
+            "id": "ADULT_SWIN",
+            "name": "49 ADULT SWIN",
+            "input": [
+                "udp://lo@239.2.2.114:9014#pnr=114"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Variedades",
+            "output": [
+                "udp://enp1s0f1@237.2.2.149:1049",
+                "http://192.168.1.5:11049"
+            ],
+            "service_name": "ADULT SWIN",
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "enable": true
+        },
+        {
+            "id": "HTV",
+            "name": "81 HTV",
+            "input": [
+                "udp://lo@239.2.2.114:9014#pnr=119"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Música",
+            "output": [
+                "udp://enp1s0f1@237.2.2.181:1081",
+                "http://192.168.1.5:11081"
+            ],
+            "service_name": "HTV",
+            "groups": {
+                "Tipo de contenido": "Música"
+            },
+            "enable": true
+        },
+        {
+            "id": "TCM",
+            "name": "51 TCM",
+            "input": [
+                "udp://lo@239.2.2.114:9014#pnr=121"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Variedades",
+            "output": [
+                "udp://enp1s0f1@237.2.2.151:1051",
+                "http://192.168.1.5:11051"
+            ],
+            "service_name": "TCM",
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "enable": true
+        },
+        {
+            "id": "TNT_NOVELAS",
+            "name": "56 TNT NOVELAS",
+            "input": [
+                "udp://lo@239.2.2.114:9014#pnr=123"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Novelas",
+            "output": [
+                "udp://enp1s0f1@237.2.2.156:1056",
+                "http://192.168.1.5:11056"
+            ],
+            "service_name": "TNT NOVELAS",
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "enable": true
+        },
+        {
+            "id": "WARNER",
+            "name": "53 WARNER",
+            "input": [
+                "udp://lo@239.2.2.114:9014#pnr=126"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Series",
+            "output": [
+                "udp://enp1s0f1@237.2.2.153:1053",
+                "http://192.168.1.5:11053"
+            ],
+            "service_name": "WARNER",
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "enable": true
+        },
+        {
+            "id": "COMEDY",
+            "name": "57 COMEDY CENTRAL",
+            "input": [
+                "udp://lo@239.2.2.115:9015#pnr=133"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Variedades",
+            "output": [
+                "udp://enp1s0f1@237.2.2.157:1057",
+                "http://192.168.1.5:11057"
+            ],
+            "service_name": "COMEDY CENTRAL",
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "enable": true
+        },
+        {
+            "id": "a01q",
+            "name": "82 KIZZY",
+            "input": [
+                "udp://lo@239.2.2.107:9007#pnr=32"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Música",
+            "output": [
+                "udp://enp1s0f1@237.2.2.182:1082",
+                "http://192.168.1.5:11082"
+            ],
+            "service_name": "KIZZY",
+            "groups": {
+                "Tipo de contenido": "Música"
+            },
+            "enable": true
+        },
+        {
+            "id": "REWIND",
+            "name": "80 REWIND",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "input": [
+                "udp://lo@239.2.2.107:9007#pnr=34"
+            ],
+            "enable": true,
+            "output": [
+                "udp://enp1s0f1@237.2.2.180:1080",
+                "http://192.168.1.5:11080"
+            ],
+            "groups": {
+                "Tipo de contenido": "Cine"
+            },
+            "service_name": "REWIND"
+        },
+        {
+            "id": "STAR",
+            "name": "65 STAR",
+            "input": [
+                "udp://lo@239.2.2.105:9005#pnr=20"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Series",
+            "output": [
+                "udp://enp1s0f1@237.2.2.165:1065",
+                "http://192.168.1.5:11065"
+            ],
+            "service_name": "STAR",
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "enable": true
+        },
+        {
+            "id": "Institucional_4",
+            "name": "04 Institucional 4",
+            "type": "spts",
+            "service_provider": "Zuana",
+            "input": [
+                "rtp://enp1s0f1@238.2.2.105:8005"
+            ],
+            "enable": true,
+            "output": [
+                "udp://enp1s0f1@237.2.2.104:1004",
+                "http://192.168.1.5:11004"
+            ],
+            "groups": {
+                "Tipo de contenido": "Institucional"
+            },
+            "service_name": "Institucional 4"
+        },
+        {
+            "id": "Institucional_3",
+            "name": "03 Institucional 3",
+            "type": "spts",
+            "service_provider": "Zuana",
+            "input": [
+                "rtp://enp1s0f1@238.2.2.105:8005"
+            ],
+            "enable": true,
+            "output": [
+                "udp://enp1s0f1@237.2.2.103:1003",
+                "http://192.168.1.5:11003"
+            ],
+            "groups": {
+                "Tipo de contenido": "Institucional"
+            },
+            "service_name": "Institucional 3"
+        },
+        {
+            "id": "ID",
+            "name": "63 ID",
+            "input": [
+                "udp://lo@239.2.2.104:9004#pnr=5"
+            ],
+            "type": "spts",
+            "service_provider": "Softproductiva",
+            "info": "Series",
+            "output": [
+                "udp://enp1s0f1@237.2.2.163:1063",
+                "http://192.168.1.5:11063"
+            ],
+            "service_name": "ID",
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "enable": true
+        },
+        {
+            "id": "UNIVERSAL",
+            "name": "66 UNIVERSAL",
+            "input": [
+                "udp://lo@239.2.2.109:9009#pnr=60"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Series",
+            "output": [
+                "udp://enp1s0f1@237.2.2.166:1066",
+                "http://192.168.1.5:11066"
+            ],
+            "service_name": "UNIVERSAL",
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "enable": true
+        },
+        {
+            "id": "TELEMUNDO",
+            "name": "55 TELEMUNDO INTERNACIONAL",
+            "input": [
+                "udp://lo@239.2.2.109:9009#pnr=59"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Novelas",
+            "output": [
+                "udp://enp1s0f1@237.2.2.155:1055",
+                "http://192.168.1.5:11055"
+            ],
+            "service_name": "TELEMUNDO INTERNACIONAL",
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "enable": true
+        },
+        {
+            "id": "a025",
+            "output": [
+                "udp://lo@239.2.2.115:9020",
+                "http://192.168.1.5:19020"
+            ],
+            "enable": false,
+            "name": "ZP20 Pack 30020",
+            "input": [
+                "srt://38.199.67.242:30020"
+            ],
+            "groups": {
+                "PACK": "Entradas Multicast"
+            },
+            "type": "spts"
+        },
+        {
+            "id": "a023",
+            "output": [
+                "udp://lo@239.2.2.104:9004",
+                "http://192.168.1.5:19004"
+            ],
+            "input": [
+                "srt://38.199.67.242:30004"
+            ],
+            "groups": {
+                "PACK": "Entradas Multicast"
+            },
+            "name": "P04 Pack 30004 DISCOVERY",
+            "enable": true,
+            "type": "spts"
+        },
+        {
+            "id": "a022",
+            "output": [
+                "udp://lo@239.2.2.105:9005"
+            ],
+            "enable": true,
+            "name": "P05 Pack 30005 DISNEY",
+            "input": [
+                "srt://38.199.67.242:30005"
+            ],
+            "groups": {
+                "PACK": "Entradas Multicast"
+            },
+            "type": "spts"
+        },
+        {
+            "id": "a01r",
+            "output": [
+                "udp://lo@239.2.2.103:9003",
+                "http://192.168.1.5:19003"
+            ],
+            "enable": true,
+            "name": "P03 Pack 30003 Nacionales",
+            "input": [
+                "srt://38.199.67.242:30003"
+            ],
+            "groups": {
+                "PACK": "Entradas Multicast"
+            },
+            "type": "spts"
+        },
+        {
+            "id": "PACK_30002",
+            "output": [
+                "udp://lo@239.2.2.102:9002",
+                "http://192.168.1.5:19002"
+            ],
+            "enable": false,
+            "name": "ZP02 Pack 30002",
+            "input": [
+                "srt://38.199.67.242:30002"
+            ],
+            "groups": {
+                "PACK": "Entradas Multicast"
+            },
+            "type": "spts"
+        },
+        {
+            "id": "PACK_30001",
+            "output": [
+                "udp://lo@239.2.2.101:9001",
+                "http://192.168.1.5:19001"
+            ],
+            "enable": false,
+            "name": "ZP01 Pack 30001",
+            "input": [
+                "srt://38.199.67.242:30001"
+            ],
+            "groups": {
+                "PACK": "Entradas Multicast"
+            },
+            "type": "spts"
+        },
+        {
+            "id": "Telecaribe",
+            "input": [
+                "udp://lo@239.2.2.103:9003#pnr=78"
+            ],
+            "enable": true,
+            "type": "spts",
+            "service_provider": "Sofproductiva",
+            "info": "Canal regional",
+            "name": "09 Telecaribe",
+            "output": [
+                "udp://enp1s0f1@237.2.2.109:1009",
+                "http://192.168.1.5:11009"
+            ],
+            "groups": {
+                "Tipo de contenido": "Nacional"
+            },
+            "service_name": "Telecaribe"
+        },
+        {
+            "id": "Colombia",
+            "input": [
+                "udp://lo@239.2.2.103:9003#pnr=75"
+            ],
+            "enable": true,
+            "type": "spts",
+            "service_provider": "Sofproductiva",
+            "info": "Canal local",
+            "name": "10 Señal Colombia",
+            "output": [
+                "udp://enp1s0f1@237.2.2.110:1010"
+            ],
+            "groups": {
+                "Tipo de contenido": "Nacional"
+            },
+            "service_name": "Senal Colombia"
+        },
+        {
+            "id": "Institucional_2",
+            "name": "02 Institucional 2",
+            "type": "spts",
+            "service_provider": "Zuana",
+            "input": [
+                "rtp://enp1s0f1@238.2.2.102:8002"
+            ],
+            "enable": true,
+            "output": [
+                "udp://enp1s0f1@237.2.2.102:1002",
+                "http://181.225.66.227:11002"
+            ],
+            "groups": {
+                "Tipo de contenido": "Institucional"
+            },
+            "service_name": "Institucional 2"
+        },
+        {
+            "id": "Institucional_1",
+            "name": "01 Institucional 1",
+            "type": "spts",
+            "service_provider": "Zuana",
+            "input": [
+                "rtp://enp1s0f1@238.2.2.105:8005"
+            ],
+            "enable": true,
+            "output": [
+                "udp://enp1s0f1@237.2.2.101:1001",
+                "http://181.225.66.227:11001"
+            ],
+            "groups": {
+                "Tipo de contenido": "Institucional"
+            },
+            "service_name": "Institucional 1"
+        },
+        {
+            "id": "DISCOVERY",
+            "input": [
+                "udp://lo@239.2.2.104:9004#pnr=3"
+            ],
+            "enable": true,
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Cultura",
+            "name": "37 DISCOVERY",
+            "output": [
+                "udp://enp1s0f1@237.2.2.137:1037",
+                "http://192.168.1.5:11037"
+            ],
+            "groups": {
+                "Tipo de contenido": "Cultural"
+            },
+            "service_name": "DISCOVERY"
+        },
+        {
+            "id": "SCIENCE",
+            "input": [
+                "udp://lo@239.2.2.104:9004#pnr=7"
+            ],
+            "enable": true,
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Cultura",
+            "name": "41 DISCOVERY SCIENCE",
+            "output": [
+                "udp://enp1s0f1@237.2.2.141:1041",
+                "http://192.168.1.5:11041"
+            ],
+            "groups": {
+                "Tipo de contenido": "Cultural"
+            },
+            "service_name": "DISCOVERY SCIENCE"
+        },
+        {
+            "id": "FMH_ATLAS",
+            "input": [
+                "udp://lo@239.2.2.107:9007#pnr=29"
+            ],
+            "enable": true,
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Cultura",
+            "name": "42 FMH ATLAS",
+            "output": [
+                "udp://enp1s0f1@237.2.2.142:1042",
+                "http://192.168.1.5:11042"
+            ],
+            "groups": {
+                "Tipo de contenido": "Cultural"
+            },
+            "service_name": "FMH ATLAS"
+        },
+        {
+            "id": "TLC",
+            "input": [
+                "udp://lo@239.2.2.104:9004#pnr=11"
+            ],
+            "enable": true,
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Variedades",
+            "name": "43 TLC",
+            "output": [
+                "udp://enp1s0f1@237.2.2.143:1043",
+                "http://192.168.1.5:11043"
+            ],
+            "groups": {
+                "Tipo de contenido": "Estilo de vida"
+            },
+            "service_name": "TLC"
+        },
+        {
+            "id": "HH",
+            "input": [
+                "udp://lo@239.2.2.104:9004#pnr=4"
+            ],
+            "enable": true,
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Variedades",
+            "name": "44 DISCOVERY H&H",
+            "output": [
+                "udp://enp1s0f1@237.2.2.144:1044",
+                "http://192.168.1.5:11044"
+            ],
+            "groups": {
+                "Tipo de contenido": "Estilo de vida"
+            },
+            "service_name": "DISCOVERY H&H"
+        },
+        {
+            "id": "FOOD",
+            "input": [
+                "udp://lo@239.2.2.104:9004#pnr=9"
+            ],
+            "enable": true,
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Variedades",
+            "name": "45 FOOD NETWORK",
+            "output": [
+                "udp://enp1s0f1@237.2.2.145:1045",
+                "http://192.168.1.249:11045"
+            ],
+            "groups": {
+                "Tipo de contenido": "Estilo de vida"
+            },
+            "service_name": "FOOD NETWORK"
+        },
+        {
+            "id": "HGTV",
+            "input": [
+                "udp://lo@239.2.2.104:9004#pnr=10"
+            ],
+            "enable": true,
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Variedades",
+            "name": "46 HGTV",
+            "output": [
+                "udp://enp1s0f1@237.2.2.146:1046",
+                "http://192.168.1.5:11046"
+            ],
+            "groups": {
+                "Tipo de contenido": "Estilo de vida"
+            },
+            "service_name": "HGTV"
+        },
+        {
+            "id": "E!",
+            "input": [
+                "udp://lo@239.2.2.109:9009#pnr=51"
+            ],
+            "enable": true,
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Variedades",
+            "name": "47 E!",
+            "output": [
+                "udp://enp1s0f1@237.2.2.147:1047",
+                "http://192.168.1.5:11047"
+            ],
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "service_name": "E!"
+        },
+        {
+            "id": "FMH_MOVIES",
+            "name": "69 FMH MOVIES",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "input": [
+                "udp://lo@239.2.2.107:9007#pnr=33"
+            ],
+            "enable": true,
+            "output": [
+                "udp://enp1s0f1@237.2.2.169:1069",
+                "http://192.168.1.5:11069"
+            ],
+            "groups": {
+                "Tipo de contenido": "Cine"
+            },
+            "service_name": "FMH MOVIES"
+        },
+        {
+            "id": "STUDIO_UNIVERSAL",
+            "name": "71 STUDIO UNIVERSAL",
+            "input": [
+                "udp://lo@239.2.2.109:9009#pnr=58"
+            ],
+            "type": "spts",
+            "service_provider": "Softproductiva",
+            "info": "Películas",
+            "output": [
+                "udp://enp1s0f1@237.2.2.171:1071",
+                "http://192.168.1.5:11071"
+            ],
+            "service_name": "STUDIO UNIVERSAL",
+            "groups": {
+                "Tipo de contenido": "Cine"
+            },
+            "enable": true
+        },
+        {
+            "id": "FMH_FAMILY",
+            "input": [
+                "udp://lo@239.2.2.107:9007#pnr=30"
+            ],
+            "enable": true,
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Películas",
+            "name": "72 FMH FAMILY",
+            "output": [
+                "udp://enp1s0f1@237.2.2.172:1072",
+                "http://192.168.1.5:11072"
+            ],
+            "groups": {
+                "Tipo de contenido": "Cine"
+            },
+            "service_name": "FMH FAMILY"
+        },
+        {
+            "id": "TNT_SERIES",
+            "name": "50 TNT SERIES",
+            "input": [
+                "udp://lo@239.2.2.114:9014#pnr=124"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Series",
+            "output": [
+                "udp://enp1s0f1@237.2.2.150:1050",
+                "http://181.225.66.227:11050"
+            ],
+            "service_name": "TNT SERIES",
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "enable": true
+        },
+        {
+            "id": "RUMBA_TV",
+            "name": "85 RUMBA TV",
+            "input": [
+                "udp://lo@239.2.2.108:9008#pnr=45"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Música",
+            "output": [
+                "udp://enp1s0f1@237.2.2.185:1085",
+                "http://181.225.66.227:11085"
+            ],
+            "service_name": "85 RUMBA TV",
+            "groups": {
+                "Tipo de contenido": "Música"
+            },
+            "enable": true
+        },
+        {
+            "id": "SPACE",
+            "name": "68 SPACE",
+            "input": [
+                "udp://lo@239.2.2.114:9014#pnr=120"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Series",
+            "output": [
+                "udp://enp1s0f1@237.2.2.168:1068",
+                "http://181.225.66.227:11068"
+            ],
+            "service_name": "SPACE",
+            "groups": {
+                "Tipo de contenido": "Cine"
+            },
+            "enable": true
+        },
+        {
+            "id": "GOLDEN_EDGE",
+            "name": "79 GOLDEN EDGE",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "input": [
+                "udp://lo@239.2.2.113:9013#pnr=106"
+            ],
+            "enable": true,
+            "output": [
+                "udp://enp1s0f1@237.2.2.179:1079",
+                "http://181.225.66.227:11079"
+            ],
+            "groups": {
+                "Tipo de contenido": "Cine"
+            },
+            "service_name": "GOLDEN EDGE"
+        },
+        {
+            "id": "GOLDEN",
+            "name": "73 GOLDEN",
+            "input": [
+                "udp://lo@239.2.2.113:9013#pnr=105"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Películas",
+            "output": [
+                "udp://enp1s0f1@237.2.2.173:1073",
+                "http://181.225.66.227:11073"
+            ],
+            "service_name": "GOLDEN",
+            "groups": {
+                "Tipo de contenido": "Cine"
+            },
+            "enable": true
+        },
+        {
+            "id": "Caracol",
+            "name": "06 Caracol",
+            "input": [
+                "udp://lo@239.2.2.103:9003#pnr=1"
+            ],
+            "type": "spts",
+            "service_provider": "www.sofproductiva.com",
+            "info": "Canal local",
+            "output": [
+                "udp://enp1s0f1@237.2.2.106:1006",
+                "http://181.225.66.227:11006"
+            ],
+            "enable": true,
+            "groups": {
+                "Tipo de contenido": "Nacional"
+            },
+            "service_name": "Caracol"
+        },
+        {
+            "id": "RCN",
+            "input": [
+                "udp://lo@239.2.2.103:9003#pnr=89"
+            ],
+            "enable": true,
+            "type": "spts",
+            "service_provider": "www.sofproductiva.com",
+            "info": "Canal local",
+            "name": "07 RCN",
+            "output": [
+                "udp://enp1s0f1@237.2.2.107:1007",
+                "http://181.225.66.227:11007"
+            ],
+            "groups": {
+                "Tipo de contenido": "Nacional"
+            },
+            "service_name": "RCN"
+        },
+        {
+            "id": "a020",
+            "output": [
+                "udp://lo@239.2.2.106:9006"
+            ],
+            "input": [
+                "srt://38.199.67.242:30006"
+            ],
+            "groups": {
+                "PACK": "Entradas Multicast"
+            },
+            "name": "P06 Pack 30006 ESPN",
+            "enable": true,
+            "type": "spts"
+        },
+        {
+            "id": "TNT",
+            "input": [
+                "udp://lo@239.2.2.114:9014#pnr=122"
+            ],
+            "enable": true,
+            "type": "spts",
+            "service_provider": "Softproductiva",
+            "info": "Películas",
+            "name": "67 TNT",
+            "output": [
+                "udp://enp1s0f1@237.2.2.167:1067",
+                "http://181.225.66.227:11067"
+            ],
+            "groups": {
+                "Tipo de contenido": "Cine"
+            },
+            "service_name": "TNT"
+        },
+        {
+            "id": "ANIMAL",
+            "name": "40 ANIMAL PLANET",
+            "input": [
+                "udp://lo@239.2.2.104:9004#pnr=2"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Cultura",
+            "output": [
+                "udp://enp1s0f1@237.2.2.140:1040",
+                "http://181.225.66.227:11040"
+            ],
+            "enable": true,
+            "groups": {
+                "Tipo de contenido": "Cultural"
+            },
+            "service_name": "ANIMAL PLANET"
+        },
+        {
+            "id": "CARTOON",
+            "name": "25 CARTOON NETWORKS",
+            "input": [
+                "udp://lo@239.2.2.114:9014#pnr=115"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Infantil",
+            "output": [
+                "udp://enp1s0f1@237.2.2.125:1025",
+                "http://181.225.66.227:11025"
+            ],
+            "enable": true,
+            "groups": {
+                "Tipo de contenido": "Infantil"
+            },
+            "service_name": "CARTOON NETWORKS"
+        },
+        {
+            "id": "a028",
+            "input": [
+                "udp://127.0.0.1:5014"
+            ],
+            "service_name": "BABY TV",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Infantil",
+            "name": "99 BABY TV (clone)",
+            "enable": true,
+            "groups": {
+                "Tipo de contenido": "Infantil"
+            },
+            "output": [
+                "udp://enp1s0f1@237.2.2.199:1099"
+            ]
+        },
+        {
+            "id": "ESPN1",
+            "name": "16 ESPN 1",
+            "input": [
+                "udp://lo@239.2.2.106:9006#pnr=21"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "ESPN 1",
+            "output": [
+                "udp://enp1s0f1@237.2.2.116:1016",
+                "http://181.225.66.227:11016"
+            ],
+            "enable": true,
+            "groups": {
+                "Tipo de contenido": "Deportes"
+            },
+            "service_name": "ESPN 1"
+        },
+        {
+            "id": "ESPN2",
+            "name": "17 ESPN 2",
+            "input": [
+                "udp://lo@239.2.2.106:9006#pnr=22"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "ESPN 2",
+            "output": [
+                "udp://enp1s0f1@237.2.2.117:1017",
+                "http://181.225.66.227:11017"
+            ],
+            "enable": true,
+            "groups": {
+                "Tipo de contenido": "Deportes"
+            },
+            "service_name": "ESPN 2"
+        },
+        {
+            "id": "ESPN3",
+            "input": [
+                "udp://lo@239.2.2.106:9006#pnr=23"
+            ],
+            "enable": true,
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "ESPN 3",
+            "name": "18 ESPN 3",
+            "output": [
+                "udp://enp1s0f1@237.2.2.118:1018",
+                "http://181.225.66.227:11018"
+            ],
+            "groups": {
+                "Tipo de contenido": "Deportes"
+            },
+            "service_name": "ESPN 3"
+        },
+        {
+            "id": "ESPN4",
+            "name": "19 ESPN 4",
+            "input": [
+                "udp://lo@239.2.2.106:9006#pnr=24"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "ESPN 4",
+            "output": [
+                "udp://enp1s0f1@237.2.2.119:1019",
+                "http://181.225.66.227:11019"
+            ],
+            "enable": true,
+            "groups": {
+                "Tipo de contenido": "Deportes"
+            },
+            "service_name": "ESPN 4"
+        },
+        {
+            "id": "ESPN5",
+            "name": "20 ESPN 5",
+            "input": [
+                "udp://lo@239.2.2.106:9006#pnr=25"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "ESPN 5",
+            "output": [
+                "udp://enp1s0f1@237.2.2.120:1020",
+                "http://181.225.66.227:11020"
+            ],
+            "enable": true,
+            "groups": {
+                "Tipo de contenido": "Deportes"
+            },
+            "service_name": "ESPN 5"
+        },
+        {
+            "id": "ESPN6",
+            "input": [
+                "udp://lo@239.2.2.106:9006#pnr=26"
+            ],
+            "enable": true,
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "ESPN 6",
+            "name": "21 ESPN 6",
+            "output": [
+                "udp://enp1s0f1@237.2.2.121:1021",
+                "http://181.225.66.227:11021"
+            ],
+            "groups": {
+                "Tipo de contenido": "Deportes"
+            },
+            "service_name": "ESPN 6"
+        },
+        {
+            "id": "ESPN7",
+            "name": "22 ESPN 7",
+            "input": [
+                "udp://lo@239.2.2.106:9006#pnr=27"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "ESPN 7",
+            "output": [
+                "udp://enp1s0f1@237.2.2.122:1022",
+                "http://181.225.66.227:11022"
+            ],
+            "enable": true,
+            "groups": {
+                "Tipo de contenido": "Deportes"
+            },
+            "service_name": "ESPN 7"
+        },
+        {
+            "id": "NARGEO",
+            "input": [
+                "udp://lo@239.2.2.105:9005#pnr=19"
+            ],
+            "enable": true,
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Cultura",
+            "name": "36 NAT GEO",
+            "output": [
+                "udp://enp1s0f1@237.2.2.136:1036",
+                "http://181.225.66.227:11036"
+            ],
+            "groups": {
+                "Tipo de contenido": "Cultural"
+            },
+            "service_name": "NAT GEO"
+        },
+        {
+            "id": "CARTOONITO",
+            "input": [
+                "udp://lo@239.2.2.114:9014#pnr=116"
+            ],
+            "service_name": "CARTOONITO",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Infantil",
+            "name": "27 CARTOONITO",
+            "output": [
+                "udp://enp1s0f1@237.2.2.127:1027",
+                "http://181.225.66.227:11027"
+            ],
+            "groups": {
+                "Tipo de contenido": "Infantil"
+            },
+            "enable": true
+        },
+        {
+            "id": "CNN",
+            "input": [
+                "udp://lo@239.2.2.114:9014#pnr=117"
+            ],
+            "service_name": "CNN",
+            "type": "spts",
+            "service_provider": "www.sofproductiva.com",
+            "info": "Canal de noticias",
+            "name": "12 CNN",
+            "output": [
+                "udp://enp1s0f1@237.2.2.112:1012",
+                "http://181.225.66.227:11012"
+            ],
+            "groups": {
+                "Tipo de contenido": "Noticias"
+            },
+            "enable": true
+        },
+        {
+            "id": "CNN_Internacional",
+            "input": [
+                "udp://lo@239.2.2.114:9014#pnr=118"
+            ],
+            "service_name": "CNN Internacional",
+            "type": "spts",
+            "service_provider": "www.sofproductiva.com",
+            "info": "Canal de noticias internacional",
+            "name": "13 CNN Internacional",
+            "output": [
+                "udp://enp1s0f1@237.2.2.113:1013",
+                "http://181.225.66.227:11013"
+            ],
+            "groups": {
+                "Tipo de contenido": "Noticias"
+            },
+            "enable": true
+        },
+        {
+            "id": "FX",
+            "input": [
+                "udp://lo@239.2.2.105:9005#pnr=18"
+            ],
+            "enable": true,
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Series",
+            "name": "64 FX",
+            "output": [
+                "udp://enp1s0f1@237.2.2.164:1064",
+                "http://181.225.66.227:11064"
+            ],
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "service_name": "FX"
+        },
+        {
+            "id": "CINECANAL",
+            "name": "70 CINECANAL",
+            "input": [
+                "udp://lo@239.2.2.105:9005#pnr=15"
+            ],
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Películas",
+            "output": [
+                "udp://enp1s0f1@237.2.2.170:1070",
+                "http://181.225.66.227:11070"
+            ],
+            "service_name": "CINECANAL",
+            "groups": {
+                "Tipo de contenido": "Cine"
+            },
+            "enable": true
+        },
+        {
+            "id": "ESTRELLAS",
+            "input": [
+                "udp://lo@239.2.2.113:9013#pnr=107"
+            ],
+            "service_name": "CANAL DE LAS ESTRELLAS",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Novelas",
+            "name": "54 CANAL DE LAS ESTRELLAS",
+            "output": [
+                "udp://enp1s0f1@237.2.2.154:1054",
+                "http://192.168.1.5:11054"
+            ],
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "enable": true
+        },
+        {
+            "id": "a021",
+            "output": [
+                "udp://lo@239.2.2.107:9007",
+                "http://192.168.1.5:19007"
+            ],
+            "groups": {
+                "PACK": "Entradas Multicast"
+            },
+            "input": [
+                "srt://38.199.67.242:30007"
+            ],
+            "name": "P07 Pack 30007 FMH",
+            "enable": true,
+            "type": "spts"
+        },
+        {
+            "id": "a027",
+            "output": [
+                "udp://lo@239.2.2.108:9008",
+                "http://192.168.1.5:19008"
+            ],
+            "groups": {
+                "PACK": "Entradas Multicast"
+            },
+            "input": [
+                "srt://38.199.67.242:30008"
+            ],
+            "name": "P08 Pack 30008 GLOBAL TV",
+            "enable": true,
+            "type": "spts"
+        },
+        {
+            "id": "a024",
+            "output": [
+                "udp://lo@239.2.2.109:9009",
+                "http://192.168.1.5:19009"
+            ],
+            "groups": {
+                "PACK": "Entradas Multicast"
+            },
+            "input": [
+                "srt://38.199.67.242:30009"
+            ],
+            "name": "P09 Pack 30009 HBO",
+            "enable": true,
+            "type": "spts"
+        },
+        {
+            "id": "a026",
+            "output": [
+                "udp://lo@239.2.2.110:9010",
+                "http://192.168.1.5:19010"
+            ],
+            "type": "spts",
+            "enable": true,
+            "name": "P10 Pack 30010 Internacional",
+            "groups": {
+                "PACK": "Entradas Multicast"
+            },
+            "input": [
+                "srt://38.199.67.242:30010"
+            ]
+        },
+        {
+            "id": "a01s",
+            "output": [
+                "udp://lo@239.2.2.111:9011",
+                "http://192.168.1.5:19011"
+            ],
+            "groups": {
+                "PACK": "Entradas Multicast"
+            },
+            "input": [
+                "srt://38.199.67.242:30011"
+            ],
+            "name": "P11 Pack 30011 NAVA",
+            "enable": true,
+            "type": "spts"
+        },
+        {
+            "id": "a01t",
+            "output": [
+                "udp://lo@239.2.2.112:9012",
+                "http://192.168.1.5:19012"
+            ],
+            "groups": {
+                "PACK": "Entradas Multicast"
+            },
+            "input": [
+                "srt://38.199.67.242:30012"
+            ],
+            "name": "P12 Pack 30012 PCTV",
+            "enable": true,
+            "type": "spts"
+        },
+        {
+            "id": "a01w",
+            "output": [
+                "udp://lo@239.2.2.113:9013",
+                "http://192.168.1.5:19012"
+            ],
+            "groups": {
+                "PACK": "Entradas Multicast"
+            },
+            "input": [
+                "srt://38.199.67.242:30013"
+            ],
+            "name": "P13 Pack 30013 TELEVISA",
+            "enable": true,
+            "type": "spts"
+        },
+        {
+            "id": "a01x",
+            "output": [
+                "udp://lo@239.2.2.114:9014",
+                "http://192.168.1.5:19012"
+            ],
+            "type": "spts",
+            "enable": true,
+            "name": "P14 Pack 30014 TORNER",
+            "groups": {
+                "PACK": "Entradas Multicast"
+            },
+            "input": [
+                "srt://38.199.67.242:30014"
+            ]
+        },
+        {
+            "id": "a01y",
+            "output": [
+                "udp://lo@239.2.2.115:9015",
+                "http://192.168.1.5:19012"
+            ],
+            "groups": {
+                "PACK": "Entradas Multicast"
+            },
+            "input": [
+                "srt://38.199.67.242:30015"
+            ],
+            "name": "P15 Pack 30015 VIACOM",
+            "enable": true,
+            "type": "spts"
+        },
+        {
+            "id": "UNO",
+            "input": [
+                "udp://lo@239.2.2.103:9003#pnr=73"
+            ],
+            "enable": true,
+            "type": "spts",
+            "output": [
+                "udp://enp1s0f1@237.2.2.108:1008",
+                "http://181.225.66.227:11008"
+            ],
+            "info": "Canal Local",
+            "groups": {
+                "Tipo de contenido": "Nacional"
+            },
+            "service_provider": "www.sofproductiva.com",
+            "service_name": "Canal UNO",
+            "name": "08 Canal UNO"
+        },
+        {
+            "id": "Cablenoticias",
+            "input": [
+                "udp://lo@239.2.2.108:9008#pnr=48"
+            ],
+            "service_name": "Cablenoticias",
+            "type": "spts",
+            "service_provider": "Softproductiva",
+            "info": "Canal de noticias",
+            "groups": {
+                "Tipo de contenido": "Noticias"
+            },
+            "output": [
+                "udp://enp1s0f1@237.2.2.111:1011",
+                "http://181.225.66.227:11011"
+            ],
+            "enable": true,
+            "name": "11 Cablenoticias"
+        },
+        {
+            "id": "DREAM",
+            "input": [
+                "udp://lo@239.2.2.111:9011#pnr=83"
+            ],
+            "service_name": "DREAMWORKS",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Infantil",
+            "groups": {
+                "Tipo de contenido": "Infantil"
+            },
+            "output": [
+                "udp://enp1s0f1@237.2.2.126:1026",
+                "http://181.225.66.227:11026"
+            ],
+            "enable": true,
+            "name": "26 DREAMWORKS"
+        },
+        {
+            "id": "TOONCAST",
+            "input": [
+                "udp://lo@239.2.2.114:9014#pnr=125"
+            ],
+            "service_name": "TOONCAST",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Infantil",
+            "groups": {
+                "Tipo de contenido": "Infantil"
+            },
+            "output": [
+                "udp://enp1s0f1@237.2.2.128:1028",
+                "http://181.225.66.227:11028"
+            ],
+            "enable": true,
+            "name": "28 TOONCAST"
+        },
+        {
+            "id": "FMH_KIDS",
+            "input": [
+                "udp://lo@239.2.2.107:9007#pnr=31"
+            ],
+            "enable": true,
+            "type": "spts",
+            "output": [
+                "udp://enp1s0f1@237.2.2.129:1029",
+                "http://181.225.66.227:11029"
+            ],
+            "info": "Infantil",
+            "groups": {
+                "Tipo de contenido": "Infantil"
+            },
+            "service_provider": "www.softproductiva.com",
+            "service_name": "FMH KIDS",
+            "name": "29 FMH KIDS"
+        },
+        {
+            "id": "FMH_ANIMOTION",
+            "input": [
+                "udp://lo@239.2.2.107:9007#pnr=28"
+            ],
+            "service_name": "FMH ANIMOTION",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Infantil",
+            "groups": {
+                "Tipo de contenido": "Infantil"
+            },
+            "output": [
+                "udp://enp1s0f1@237.2.2.130:1030",
+                "http://181.225.66.227:11030"
+            ],
+            "enable": true,
+            "name": "30 FMH ANIMOTION"
+        },
+        {
+            "id": "D_KIDS",
+            "input": [
+                "udp://lo@239.2.2.104:9004#pnr=6"
+            ],
+            "service_name": "DISCOVERY KIDS",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Infantil",
+            "groups": {
+                "Tipo de contenido": "Infantil"
+            },
+            "output": [
+                "udp://enp1s0f1@237.2.2.131:1031",
+                "http://181.225.66.227:11031"
+            ],
+            "enable": true,
+            "name": "31 DISCOVERY KIDS"
+        },
+        {
+            "id": "NICK",
+            "input": [
+                "udp://lo@239.2.2.115:9015#pnr=138"
+            ],
+            "service_name": "NICKELODEON",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Infantil",
+            "groups": {
+                "Tipo de contenido": "Infantil"
+            },
+            "output": [
+                "udp://enp1s0f1@237.2.2.132:1032",
+                "http://181.225.66.227:11032"
+            ],
+            "enable": true,
+            "name": "32 NICKELODEON"
+        },
+        {
+            "id": "DISNEY",
+            "input": [
+                "udp://lo@239.2.2.105:9005#pnr=16"
+            ],
+            "service_name": "DISNEY",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Infantil",
+            "groups": {
+                "Tipo de contenido": "Infantil"
+            },
+            "output": [
+                "udp://enp1s0f1@237.2.2.133:1033",
+                "http://181.225.66.227:11033"
+            ],
+            "enable": true,
+            "name": "33 DISNEY"
+        },
+        {
+            "id": "BABY_TV",
+            "input": [
+                "udp://127.0.0.1:5014"
+            ],
+            "service_name": "BABY TV",
+            "type": "spts",
+            "output": [
+                "udp://enp1s0f1@237.2.2.134:1034",
+                "http://181.225.66.227:11034"
+            ],
+            "info": "Infantil",
+            "groups": {
+                "Tipo de contenido": "Infantil"
+            },
+            "service_provider": "www.softproductiva.com",
+            "enable": true,
+            "name": "34 BABY TV"
+        },
+        {
+            "id": "BITME",
+            "input": [
+                "udp://lo@239.2.2.113:9013#pnr=112"
+            ],
+            "service_name": "BITEME",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Infantil",
+            "groups": {
+                "Tipo de contenido": "Infantil"
+            },
+            "output": [
+                "udp://enp1s0f1@237.2.2.135:1035",
+                "http://181.225.66.227:11035"
+            ],
+            "enable": true,
+            "name": "35 BITME"
+        },
+        {
+            "id": "TURBO",
+            "input": [
+                "udp://lo@239.2.2.104:9004#pnr=8"
+            ],
+            "enable": true,
+            "type": "spts",
+            "output": [
+                "udp://enp1s0f1@237.2.2.123:1023",
+                "http://181.225.66.227:11023"
+            ],
+            "info": "Canal de automovilismo",
+            "groups": {
+                "Tipo de contenido": "Deportes"
+            },
+            "service_provider": "www.softproductiva.com",
+            "service_name": "TURBO",
+            "name": "23 TURBO"
+        },
+        {
+            "id": "TYC",
+            "input": [
+                "udp://lo@239.2.2.111:9011#pnr=84"
+            ],
+            "enable": true,
+            "type": "spts",
+            "output": [
+                "udp://enp1s0f1@237.2.2.124:1024",
+                "http://181.225.66.227:11024"
+            ],
+            "info": "Canal de futbol",
+            "groups": {
+                "Tipo de contenido": "Deportes"
+            },
+            "service_provider": "www.softproductiva.com",
+            "service_name": "TYC SPORTS",
+            "name": "24 TYC SPORTS"
+        },
+        {
+            "id": "SONY",
+            "input": [
+                "udp://lo@239.2.2.109:9009#pnr=56"
+            ],
+            "enable": true,
+            "type": "spts",
+            "output": [
+                "udp://enp1s0f1@237.2.2.162:1062",
+                "http://181.225.66.227:11062"
+            ],
+            "info": "Series",
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "service_provider": "www.softproductiva.com",
+            "service_name": "SONY",
+            "name": "62 SONY"
+        },
+        {
+            "id": "ANX",
+            "input": [
+                "udp://lo@239.2.2.109:9009#pnr=50"
+            ],
+            "enable": true,
+            "type": "spts",
+            "output": [
+                "udp://enp1s0f1@237.2.2.161:1061",
+                "http://181.225.66.227:11061"
+            ],
+            "info": "Música",
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "service_provider": "www.softproductiva.com",
+            "service_name": "AXN",
+            "name": "61 AXN"
+        },
+        {
+            "id": "USA",
+            "input": [
+                "udp://lo@239.2.2.109:9009#pnr=61"
+            ],
+            "enable": true,
+            "type": "spts",
+            "output": [
+                "udp://enp1s0f1@237.2.2.160:1060",
+                "http://181.225.66.227:11060"
+            ],
+            "info": "Música",
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "service_provider": "www.softproductiva.com",
+            "service_name": "USA",
+            "name": "60 USA"
+        },
+        {
+            "id": "AE",
+            "input": [
+                "udp://lo@239.2.2.109:9009#pnr=49"
+            ],
+            "enable": true,
+            "type": "spts",
+            "output": [
+                "udp://enp1s0f1@237.2.2.159:1059",
+                "http://181.225.66.227:11059"
+            ],
+            "info": "Series",
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "service_provider": "www.softproductiva.com",
+            "service_name": "A&E",
+            "name": "59 A&E"
+        },
+        {
+            "id": "SONY_MOVIES",
+            "input": [
+                "udp://lo@239.2.2.109:9009#pnr=57"
+            ],
+            "service_name": "SONY MOVIES",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Películas",
+            "groups": {
+                "Tipo de contenido": "Cine"
+            },
+            "output": [
+                "udp://enp1s0f1@237.2.2.174:1074",
+                "http://186.145.137.48:11074"
+            ],
+            "enable": true,
+            "name": "74 SONY MOVIES"
+        },
+        {
+            "id": "H1",
+            "input": [
+                "udp://lo@239.2.2.109:9009#pnr=52"
+            ],
+            "name": "38 HISTORY 1",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Cultura",
+            "enable": true,
+            "output": [
+                "udp://enp1s0f1@237.2.2.138:1038",
+                "http://181.225.66.227:11038"
+            ],
+            "service_name": "HISTORY 1",
+            "groups": {
+                "Tipo de contenido": "Cultural"
+            }
+        },
+        {
+            "id": "H2",
+            "input": [
+                "udp://lo@239.2.2.109:9009#pnr=53"
+            ],
+            "name": "39 HISTORY 2",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Cultura",
+            "enable": true,
+            "output": [
+                "udp://enp1s0f1@237.2.2.139:1039",
+                "http://181.225.66.227:11039"
+            ],
+            "service_name": "HISTORY 2",
+            "groups": {
+                "Tipo de contenido": "Cultural"
+            }
+        },
+        {
+            "id": "LIFE",
+            "input": [
+                "udp://lo@239.2.2.109:9009#pnr=55"
+            ],
+            "service_name": "LIFE TIME",
+            "type": "spts",
+            "service_provider": "www.softproductiva.com",
+            "info": "Variedades",
+            "groups": {
+                "Tipo de contenido": "Series"
+            },
+            "output": [
+                "udp://enp1s0f1@237.2.2.148:1048",
+                "http://181.225.66.227:11048"
+            ],
+            "enable": true,
+            "name": "48 LIFE TIME"
+        },
+        {
+            "id": "DW_ES",
+            "input": [
+                "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream03/streamPlaylist.m3u8"
+            ],
+            "enable": true,
+            "type": "spts",
+            "output": [
+                "udp://enp1s0f1@237.2.2.114:1014",
+                "http://181.225.66.227:11014"
+            ],
+            "info": "Canal alemán de noticias en español",
+            "groups": {
+                "Tipo de contenido": "Noticias"
+            },
+            "service_provider": "www.sofproductiva.com",
+            "service_name": "DW ES",
+            "name": "14 DW ES"
+        },
+        {
+            "id": "RT_ES",
+            "input": [
+                "https://rt-esp.rttv.com/live/rtesp/playlist_2500Kb.m3u8"
+            ],
+            "service_name": "RT ES",
+            "type": "spts",
+            "service_provider": "Softproductiva",
+            "info": "Canal ruso de noticias en español",
+            "groups": {
+                "Tipo de contenido": "Noticias"
+            },
+            "output": [
+                "udp://enp1s0f1@237.2.2.115:1015",
+                "http://181.225.66.227:11015"
+            ],
+            "enable": true,
+            "name": "15 RT ES"
+        },
+        {
+            "id": "Institucional_5",
+            "name": "05 Institucional 5",
+            "type": "spts",
+            "service_provider": "Zuana",
+            "input": [
+                "https://5fc584f3f19c9.streamlock.net:443/cristovision/videocristovision/playlist.m3u8"
+            ],
+            "enable": true,
+            "output": [
+                "udp://enp1s0f1@237.2.2.105:1005",
+                "http://181.225.66.227:11005"
+            ],
+            "service_name": "Institucional 5",
+            "groups": {
+                "Tipo de contenido": "Institucional"
+            }
+        }
+    ],
+    "users": {
+        "admin": {
+            "cipher": "35a3673cb6c8222dd4a5b9452efedffc",
+            "type": 1,
+            "enable": true,
+            "created": 1742258029
+        },
+        "bonnadona": {
+            "cipher": "4adb71391ea8edac82643858ac8bf9b2",
+            "type": 2,
+            "created": 1757274630,
+            "enable": true,
+            "comment": "Para monitorear el rendimiento"
+        }
+    },
+    "categories": [
+        {
+            "groups": [
+                {
+                    "name": "Institucional"
+                },
+                {
+                    "name": "Nacional"
+                },
+                {
+                    "name": "Noticias"
+                },
+                {
+                    "name": "Deportes"
+                },
+                {
+                    "name": "Infantil"
+                },
+                {
+                    "name": "Cultural"
+                },
+                {
+                    "name": "Estilo de vida"
+                },
+                {
+                    "name": "Series"
+                },
+                {
+                    "name": "Cine"
+                },
+                {
+                    "name": "Música"
+                }
+            ],
+            "name": "Tipo de contenido"
+        },
+        {
+            "groups": [
+                {
+                    "name": "Entradas Multicast"
+                }
+            ],
+            "name": "PACK"
+        }
+    ],
+    "gid": 466640,
+    "settings": {
+        "control_port": "45021",
+        "http_play_stream": true
+    }
+}
